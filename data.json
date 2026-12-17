@@ -40,7 +40,7 @@
         "netIncome": 155.56
       }
     ],
-    "price": 280.39,
+    "price": 280.46,
     "eps": 36.18,
     "bvps": 318.74,
     "roe": 11.35,
@@ -230,12 +230,12 @@
         "netIncome": 76.96
       }
     ],
-    "price": 410.94,
+    "price": 410.22,
     "eps": 52.35,
     "bvps": 216.33,
     "roe": 24.2,
     "de": 0.4799,
-    "pe": 7.85,
+    "pe": 7.84,
     "pb": 1.9,
     "divYield": 0.98,
     "priceHistory": {
@@ -420,14 +420,14 @@
         "netIncome": 65.71
       }
     ],
-    "price": 287.5,
+    "price": 287.3,
     "eps": 44.7,
     "bvps": 296.87,
     "roe": 15.06,
     "de": null,
     "pe": 6.43,
     "pb": 0.97,
-    "divYield": 6.97,
+    "divYield": 6.98,
     "priceHistory": {
       "1W": [
         {
@@ -610,7 +610,7 @@
         "netIncome": 85.36
       }
     ],
-    "price": 577.25,
+    "price": 577.47,
     "eps": 61.41,
     "bvps": 178.71,
     "roe": 34.36,
@@ -800,14 +800,14 @@
         "netIncome": 90.93
       }
     ],
-    "price": 540.0,
+    "price": 540.29,
     "eps": 50.18,
     "bvps": 147.13,
     "roe": 34.11,
     "de": null,
-    "pe": 10.76,
+    "pe": 10.77,
     "pb": 3.67,
-    "divYield": 5.01,
+    "divYield": 5.0,
     "priceHistory": {
       "1W": [
         {
@@ -990,14 +990,14 @@
         "netIncome": 126.12
       }
     ],
-    "price": 301.99,
+    "price": 301.73,
     "eps": 50.85,
     "bvps": 154.68,
     "roe": 32.88,
     "de": null,
-    "pe": 5.94,
+    "pe": 5.93,
     "pb": 1.95,
-    "divYield": 10.59,
+    "divYield": 10.6,
     "priceHistory": {
       "1W": [
         {
